@@ -1,0 +1,9 @@
+{
+  "name": "ember-star-relay",
+  "version": "1.0.0",
+  "description": "燼星騎士團 線上組隊中繼伺服器",
+  "main": "relay.js",
+  "scripts": { "start": "node relay.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}

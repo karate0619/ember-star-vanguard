@@ -1,0 +1,10 @@
+# Render 一鍵部署：線上組隊中繼伺服器（免費方案）
+services:
+  - type: web
+    name: ember-star-relay
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node relay.js
+    healthCheckPath: /
